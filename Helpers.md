@@ -1,10 +1,8 @@
-## Helpers
-
 This page provides a listing of the helpers provided by `dustjs-helpers`.
 
-### Logic Helpers
+## Logic Helpers
 
-#### {@eq}, {@ne}, {@gt}, {@lt}, {@gte}, {@lte}
+### {@eq}, {@ne}, {@gt}, {@lt}, {@gte}, {@lte}
 
 These comparison helpers take two inputs, `key` and `value`. `key` is the "left-hand" comparison.
 
@@ -39,7 +37,7 @@ Unless specified, both `key` and `value` will be coerced to the type of `value`.
     {@eq key=passwordCorrect value="false" type="boolean"}Wrong password{/eq}
     
 
-#### {@select}
+### {@select}
 
 `{@select}` provides a key value that can be tested within its scope to output desired values. It mimics the switch/case statement.
 
@@ -61,7 +59,7 @@ Any of the previous comparison helpers can be used inside `{@select}`.
 
 Each test condition is executed in order. If a condition is true, its body is output and all subsequent condtions are skipped. If no test condition has been met and a @default is encountered, it will be executed and the select process terminates.
 
-####  {@math}
+###  {@math}
 
 The math helper provides simple computational capabilities. Operations supported are:
 
@@ -86,7 +84,7 @@ The helper computes a result using the key, method, and operand values.
     {@math key="-8" method="abs"/} - Result will be 8
     {@math key="{$idx}" method="mod" operand="2"/} - Return 0 or 1 according to $idx value
 
-##### {@math} with bodies
+#### {@math} with bodies
 
 Sometimes you need to choose something to output based on the result of a math helper computation. For example, if the table row number is odd, you want to give it a gray background. 
 
@@ -118,7 +116,7 @@ Another example
 
 Using the nested @eq @lt etc. syntax allows you to output values like a select/case similar to the select helper.
 
-#### {@if}
+### {@if}
 
 ***WARNING:** Planned deprecation in 1.5.0*
 
@@ -147,9 +145,9 @@ Caveat #1: In the above example, if there is a possibility of undefined or false
 Caveat #2:  The if helper internally uses javascript eval, for complex expression evaluation. Excessive usage of if may lead to sub-optimal performance with rendering, since eval is known to be slow. 
 
 
-### Other Helpers
+## Other Helpers
 
-####  {@sep}
+###  {@sep}
 
 When outputting lists of things, you often need to do something different for the last iteration. Consider the case
 
@@ -169,7 +167,7 @@ This can be fixed by using the `{@sep}` helper tag as follows:
 
 The `{@sep}` helper tag will output its body content unless this is the final iteration of the containing loop.
 
-#### {@idx}
+### {@idx}
 
 ***WARNING:** Planned deprecation in 1.5.0*
 
@@ -185,7 +183,7 @@ For example,
 
 Here we are using idx to generate a unique id for each option tag in a dropdown. Therefore, we would have "id_0, id_1,... for id values. Within the idx helper {.} references the current iteration count.
 
-#### {@size}
+### {@size}
 
 The `{@size}` helper computes the size of the `key` parameter. The size computed depends on the type of the subject parameter as follows:
 
@@ -196,7 +194,7 @@ The `{@size}` helper computes the size of the `key` parameter. The size computed
 - Undefined, 0, empty string - zero
 - Any other value - length after conversion to string
 
-#### {@contextDump}
+### {@contextDump}
 
 The `{@contextDump}` helper outputs the current context  portion of the JSON data model to the output stream. This can help with debugging if you suspect the context data is not as expected or you aren't sure what the current context is.
 
