@@ -1,4 +1,3 @@
-## Contributing
 Open https://github.com/linkedin/dustjs-helpers in a browser and fork it. Then clone your fork:
 
         git clone https://github.com/<your github account>/dustjs-helpers dustjs-helpers
