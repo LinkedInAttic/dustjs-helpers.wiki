@@ -3,7 +3,7 @@ Deprecation warnings in the Dust logs link here. You can find information on wha
 ## {@if}
 **Deprecated in:** 1.4.1
 
-**Removed in:** 1.5.0
+**Removed in:** 1.6.0
 
 **Deprecated because:** `{@if}` uses `eval()` internally, which greatly impacts both the speed at which your template can be rendered as well as the security of your application. In addition, using this helper allows template authors to inject considerable amounts of logic into their template, which goes against the philosophy of Dust.
 
@@ -36,7 +36,7 @@ Deprecation warnings in the Dust logs link here. You can find information on wha
 ## {@idx}
 **Deprecated in:** 1.4.1
 
-**Removed in:** 1.5.0
+**Removed in:** 1.6.0
 
 **Deprecated because:** this helper function has been replaced by a Dust built-in grammar feature.
 
