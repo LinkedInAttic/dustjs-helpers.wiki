@@ -15,12 +15,18 @@ The helpers addon package is published on npm as `dustjs-helpers`. Its version n
 
 ### Deprecating Functionality
 
-We follow a policy of deprecating a feature in a minor version, and then removing the feature in the next minor version. Deprecated features will be surfaced via the changelog and will throw a log WARN when they are used.
+Deprecated features will be surfaced via the changelog and will throw a log WARN when they are used. The WARN points to the [deprecated features page](https://github.com/linkedin/dustjs-helpers/wiki/Deprecated-Features).
 
-> For example, a feature that is present in `dustjs-helpers` **1.4** could be deprecated in **1.5**
-> and removed no earlier than **1.6**. This means that any non-deprecated feature you are using with
-> a given Dust version is guaranteed to exist for the entire life of that Dust version.
+Any non-deprecated feature is guaranteed to be available for the entire life of all versions of Dust supported by that version of the helpers.
 
-***
+> For example, a feature that is deprecated in version **1.4.1**, which supports `dustjs` **2.4** and **2.5**,
+> will not be removed until at least version **1.6.0**, which supports `dustjs` **2.6** and **2.7**.
+
+> A feature that is deprecated in **1.5.0** could also be removed in version **1.6.0**, since the feature was
+> never present in a non-deprecated state in the 1.5 branch.
+
+## Contributing to the Helpers
+
+We welcome pull requests! If your pull request adds new functionality or makes significant changes, it might be worth opening an issue first to trial your idea.
 
 [How to Contribute](Contributing)
