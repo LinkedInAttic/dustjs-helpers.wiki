@@ -24,12 +24,12 @@ Note that all of these helpers support an `{:else}` block so you can output an a
        You didn't pass! Try again.
     {/gt}
     
-Unless specified, both `key` and `value` will be coerced to the type of `value`. This is especially important for comparisons involving `{@eq}`. If you need to coerce to a certain type, use the `type` parameter.
+Unless a type is specified, both `key` and `value` will be compared using their current types. This is especially important for comparisons involving `{@eq}`. If you need to coerce to a certain type, use the `type` parameter.
 
     {! WRONG: Looks for a key named `false` in the context !}
     {@eq key=passwordCorrect value=false}Wrong password{/eq}
     {! WRONG: Compares passwordCorrect to the string "false" !}
-    {@eq key=passwordCorrect value="false""}Wrong password{/eq}
+    {@eq key=passwordCorrect value="false"}Wrong password{/eq}
 
 ***
 
