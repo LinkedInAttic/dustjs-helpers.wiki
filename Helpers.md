@@ -118,7 +118,7 @@ Using the nested @eq @lt etc. syntax allows you to output values like a select/c
 
 ### {@if}
 
-***WARNING:** Planned deprecation in 1.5.0*
+_**WARNING:** Planned deprecation in 1.6.0_
 
 There are a few cases where a simple true/false or exists/non-exists or single eq or lt or gt test won't suffice. For those, there is the if helper. 
 
@@ -169,7 +169,7 @@ The `{@sep}` helper tag will output its body content unless this is the final it
 
 ### {@idx}
 
-***WARNING:** Planned deprecation in 1.5.0*
+_**WARNING:** Planned deprecation in 1.6.0_
 
 The idx helper tag provides a way to get the index of the current iteration. The need for this has been eliminated by the introduction of `{$idx}`.
 
