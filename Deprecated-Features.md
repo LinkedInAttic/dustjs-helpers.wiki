@@ -1,7 +1,7 @@
 Deprecation warnings in the Dust logs link here. You can find information on what features are deprecated, along with suggestions for how to replace those features in your Dust templates.
 
 ## {@if}
-**Deprecated in:** 1.4.1
+**Deprecated in:** 1.5.0
 
 **Removed in:** 1.6.0
 
@@ -34,7 +34,7 @@ Deprecation warnings in the Dust logs link here. You can find information on wha
     }
 
 ## {@idx}
-**Deprecated in:** 1.4.1
+**Deprecated in:** 1.5.0
 
 **Removed in:** 1.6.0
 
