@@ -1,5 +1,17 @@
 Deprecation warnings in the Dust logs link here. You can find information on what features are deprecated, along with suggestions for how to replace those features in your Dust templates.
 
+## {@default}
+**Deprecated in:** 1.6.0
+
+**Removed in:** 1.7.0
+
+**Deprecated because:** `{@default}` has been replaced by `{@none}`, which has the same semantics. There are some slight differences, which are enhancements:
+
+  * `{@default}` had to be the last thing in your `{@select}`, but `{@none}` can appear anywhere in the block, even before your truth tests.
+  * The block stopped rendering after `{@default}` was reached, but you can have as many `{@none}` helpers as you want.
+
+**Alternatives:** You can replace `{@default}` with `{@none}` directly.
+
 ## {@if}
 **Deprecated in:** 1.5.0
 
