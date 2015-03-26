@@ -1,5 +1,25 @@
 Deprecation warnings in the Dust logs link here. You can find information on what features are deprecated, along with suggestions for how to replace those features in your Dust templates.
 
+## {@tap}
+**Deprecated in:** 1.6.2
+
+**Removed in:** 1.8.0
+
+**Deprecated because:** Starting in Dust 2.6.2, use `Context#resolve` to do the same thing.
+
+**Alternatives:**
+For code that looked like this:
+
+```js
+evaluatedVal = dust.helpers.tap(val, chunk, context);
+```
+
+Replace with:
+
+```js
+evaluatedVal = context.resolve(val);
+```
+
 ## {@default}
 **Deprecated in:** 1.6.0
 
